@@ -34,8 +34,8 @@
 
 ### 1. 下载
 
-- 在 [Releases](../../releases) 页面下载最新的 `Kindle传书助手.exe`；
-- 想要转换引擎（txt / epub → azw3）的同学，可以顺便下载同一页面的 `calibre-portable-installer`（免费开源的电子书转换神器，官方版）。
+- 在 [Releases](../../releases) 页面下载最新的 `Kindle-ChuanShu-v2.0.0.exe`（主程序，可自行改名为"Kindle传书助手.exe"）；
+- 想要转换引擎（txt / epub → azw3）的同学，可以顺便下载同一页面的 `calibre-portable-installer-9.21.0.exe`（免费开源的电子书转换神器，官方版）。
 
 ### 2. 运行
 
