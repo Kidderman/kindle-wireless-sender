@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.spec
+
+# PyInstaller
+build/
+dist/
+
+# 本地运行的转换引擎 / 数据，不入库
+CalibrePortable/
+Calibre Portable/
+Kindle传书/
+Kindle传书_原始文件/
+kindle_*.json
